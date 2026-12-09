@@ -6,6 +6,8 @@
 ![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-0284c7)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-6366f1)
 
+> **支持我们 · 16688 官方小店**：如果本开源网络诊断工具箱帮你快速定位了开发网络问题，欢迎光临我们的 **16688 官方小店** 购买支持，感谢陪伴与鼓励：[https://www.16688.com.cn/shop/S314696](https://www.16688.com.cn/shop/S314696)
+
 ---
 
 ## 为什么做这个工具？
@@ -54,7 +56,7 @@ python check_us_region_and_ipv6.py
 
 ## 配套桌面方案参考
 
-如果你希望跳过繁琐的手动规则维护与 CLI 环境变量排查，可以参考我们日常配套使用的开箱即用 Windows 桌面方案：**小泡狐桌面端（Xiaopohu Desktop v2.1.5）**：
+如果你希望跳过繁琐的手动规则维护与 CLI 环境变量排查，可以参考我们日常配套使用的开箱即用 Windows 桌面方案：**RanSpeed（小泡狐桌面端 v3.0.3）**：
 - 内置 **MetaCubeX `.mrs` 分流规则引擎** 与 24 小时规则热更新；
 - 支持 **TUN 全栈接管 + 自动容灾切换 + 桌面 AI 宠物伴侣**；
 - 新邮箱支持免密体验 5 GB / 24h 并全网公开校验哈希：
@@ -64,3 +66,4 @@ python check_us_region_and_ipv6.py
   - 官方 X 动态与答疑：[https://x.com/xiaopaohu_cloud](https://x.com/xiaopaohu_cloud)
   - 官方 Telegram 用户交流群：[https://t.me/+RN6ywCiU4_piYzVl](https://t.me/+RN6ywCiU4_piYzVl)
   - 发布仓库与 SHA256 校验：[https://github.com/sketchsketch942008-star/Xiaopohu-Desktop](https://github.com/sketchsketch942008-star/Xiaopohu-Desktop)
+  - 16688 官方小店（购买支持）：[https://www.16688.com.cn/shop/S314696](https://www.16688.com.cn/shop/S314696)
